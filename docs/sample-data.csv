@@ -1,0 +1,6 @@
+"ID Transacción","Fecha","Nombre Cliente","Email Cliente","Dirección","Categoría Producto","SKU","Nombre Producto","Precio Unitario","Cantidad","Nombre Proveedor","Contacto Proveedor"
+"001","2024-01-15","Juan Pérez","juan.perez@email.com","Calle Principal 123, Ciudad","Electrónica","ELEC-001","Laptop Pro",1200.00,1,"Tech Supplier S.A.","contacto@techsupplier.com"
+"002","2024-01-16","María García","maria.garcia@email.com","Avenida Secundaria 456, Ciudad","Ropa","ROP-001","Camiseta Premium",35.50,2,"Fashion Ltd","ventas@fashion.com"
+"003","2024-01-17","Juan Pérez","juan.perez@email.com","Calle Principal 123, Ciudad","Electrónica","ELEC-002","Mouse Inalámbrico",25.00,1,"Tech Supplier S.A.","contacto@techsupplier.com"
+"004","2024-01-18","Carlos López","carlos.lopez@email.com","Plaza Central 789, Ciudad","Hogar","HOG-001","Juego de Sartenes",89.99,1,"Home Essentials","info@homeessentials.com"
+"005","2024-01-19","María García","maria.garcia@email.com","Avenida Secundaria 456, Ciudad","Electrónica","ELEC-003","Auriculares Bluetooth",79.99,1,"Tech Supplier S.A.","contacto@techsupplier.com"
